@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard 初始页面（待还原）</title>
+  <style>
+    :root { font-family: Arial, "Microsoft YaHei", sans-serif; color: #273142; background: #f3f5f9; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    header { height: 58px; background: #1f2937; color: #fff; display: flex; align-items: center; padding: 0 28px; gap: 24px; }
+    .brand { font-size: 20px; font-weight: 700; margin-right: auto; }
+    .search { width: 360px; padding: 9px 14px; border-radius: 999px; border: 0; }
+    .layout { display: grid; grid-template-columns: 245px 1fr; min-height: calc(100vh - 58px); }
+    aside { background: #eef1f6; border-right: 1px solid #d8dee8; padding: 24px 18px; }
+    aside a { display: block; color: #48566a; text-decoration: none; padding: 11px 14px; border-radius: 10px; margin-bottom: 8px; font-weight: 600; }
+    aside a.active { background: #e0ecff; color: #2556d9; }
+    .saved { margin-top: 34px; font-size: 13px; color: #697386; text-transform: uppercase; letter-spacing: .06em; }
+    main { padding: 32px 38px; }
+    .toolbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; }
+    h1 { font-size: 36px; margin: 0; font-weight: 800; }
+    .btns button { border: 1px solid #b8c2d3; background: #fff; color: #344054; padding: 8px 16px; border-radius: 8px; margin-left: 8px; font-weight: 600; }
+    .chart { height: 270px; background: #ffffff; border: 1px dashed #b9c3d4; border-radius: 20px; padding: 22px; margin-bottom: 34px; display: flex; align-items: flex-end; gap: 16px; }
+    .bar { flex: 1; background: linear-gradient(#8cb4ff, #3f6fe5); border-radius: 8px 8px 0 0; }
+    .bar:nth-child(1) { height: 40%; } .bar:nth-child(2) { height: 70%; } .bar:nth-child(3) { height: 52%; } .bar:nth-child(4) { height: 86%; } .bar:nth-child(5) { height: 62%; } .bar:nth-child(6) { height: 74%; } .bar:nth-child(7) { height: 45%; }
+    h2 { font-size: 28px; margin: 0 0 18px; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(15,23,42,.08); }
+    th, td { padding: 14px 18px; border-bottom: 1px solid #e5e7eb; text-align: left; }
+    th { background: #f9fafb; color: #344054; }
+    @media (max-width: 800px) { .layout { grid-template-columns: 1fr; } aside { display: none; } .search { width: 180px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Company name</div>
+    <input class="search" placeholder="Search" />
+    <span>Sign out</span>
+  </header>
+  <div class="layout">
+    <aside>
+      <a class="active" href="#">Dashboard</a>
+      <a href="#">Orders</a>
+      <a href="#">Products</a>
+      <a href="#">Customers</a>
+      <a href="#">Reports</a>
+      <a href="#">Integrations</a>
+      <div class="saved">Saved reports</div>
+      <a href="#">Current month</a>
+      <a href="#">Last quarter</a>
+      <a href="#">Social engagement</a>
+      <a href="#">Year-end sale</a>
+    </aside>
+    <main>
+      <div class="toolbar">
+        <h1>Dashboard</h1>
+        <div class="btns"><button>Share</button><button>Export</button><button>This week</button></div>
+      </div>
+      <div class="chart"><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div></div>
+      <h2>Section title</h2>
+      <table>
+        <thead><tr><th>#</th><th>Header</th><th>Header</th><th>Header</th><th>Header</th></tr></thead>
+        <tbody>
+          <tr><td>1,001</td><td>random</td><td>data</td><td>placeholder</td><td>text</td></tr>
+          <tr><td>1,002</td><td>placeholder</td><td>irrelevant</td><td>visual</td><td>layout</td></tr>
+          <tr><td>1,003</td><td>data</td><td>rich</td><td>dashboard</td><td>tabular</td></tr>
+          <tr><td>1,004</td><td>text</td><td>random</td><td>layout</td><td>dashboard</td></tr>
+        </tbody>
+      </table>
+    </main>
+  </div>
+</body>
+</html>
